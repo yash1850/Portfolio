@@ -1,0 +1,215 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Yash Vardhan Sharma | AI & Web Developer</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+<style>
+:root{
+  --bg:#0f172a;
+  --card:rgba(255,255,255,0.05);
+  --accent:#38bdf8;
+  --text:white;
+}
+
+body.light{
+  --bg:#f1f5f9;
+  --card:rgba(0,0,0,0.05);
+  --text:#0f172a;
+}
+
+*{
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
+  font-family:'Inter',sans-serif;
+  scroll-behavior:smooth;
+}
+
+body{
+  background:var(--bg);
+  color:var(--text);
+  transition:0.3s;
+}
+
+section{
+  padding:80px 10%;
+}
+
+nav{
+  display:flex;
+  justify-content:space-between;
+  padding:20px 10%;
+  position:fixed;
+  width:100%;
+  backdrop-filter:blur(10px);
+}
+
+nav h2{
+  color:var(--accent);
+}
+
+nav button{
+  background:none;
+  border:1px solid var(--accent);
+  padding:6px 12px;
+  color:var(--accent);
+  cursor:pointer;
+  border-radius:6px;
+}
+
+.hero{
+  height:100vh;
+  display:flex;
+  flex-direction:column;
+  justify-content:center;
+}
+
+.hero h1{
+  font-size:52px;
+}
+
+.hero span{
+  color:var(--accent);
+}
+
+.btn{
+  margin-top:20px;
+  padding:12px 24px;
+  border:none;
+  background:var(--accent);
+  color:#000;
+  font-weight:600;
+  border-radius:6px;
+  cursor:pointer;
+  margin-right:10px;
+}
+
+.card{
+  background:var(--card);
+  padding:25px;
+  border-radius:12px;
+  margin-top:20px;
+  backdrop-filter:blur(10px);
+  transition:0.3s;
+}
+
+.card:hover{
+  transform:translateY(-6px);
+}
+
+.grid{
+  display:grid;
+  grid-template-columns:repeat(auto-fit,minmax(280px,1fr));
+  gap:20px;
+}
+
+.skills span{
+  display:inline-block;
+  background:var(--card);
+  padding:8px 14px;
+  border-radius:20px;
+  margin:8px;
+}
+
+footer{
+  text-align:center;
+  padding:30px;
+  opacity:0.6;
+}
+</style>
+</head>
+
+<body>
+
+<nav>
+  <h2>Yash.dev</h2>
+  <button onclick="toggleMode()">Toggle Mode</button>
+</nav>
+
+<section class="hero">
+  <h1>Hi, I'm <span>Yash Vardhan Sharma</span></h1>
+  <p>AI/ML Enthusiast • Full Stack Developer • 400+ LeetCode</p>
+  <div>
+    <button class="btn">Download Resume</button>
+    <button class="btn">GitHub</button>
+  </div>
+</section>
+
+<section>
+  <h2>About Me</h2>
+  <div class="card">
+    Passionate CSE student and Founder of Qube Media.  
+    Built AI-powered systems, full-stack platforms, and contributed to NLP research.  
+    Strong problem-solving with 400+ DSA problems solved.
+  </div>
+</section>
+
+<section>
+  <h2>Projects</h2>
+  <div class="grid">
+
+    <div class="card">
+      <h3>WASTE_BOT</h3>
+      <p>AI Smart Dustbin using EfficientNetV2-S + Arduino servo automation.</p>
+      <small>PyTorch • Embedded Systems • CNN</small>
+    </div>
+
+    <div class="card">
+      <h3>EduTech Platform</h3>
+      <p>Full-stack learning system with quizzes & chatbot.</p>
+      <small>HTML • CSS • JS</small>
+    </div>
+
+    <div class="card">
+      <h3>Fake News Detection</h3>
+      <p>Hybrid ML + BiLSTM-Attention fusion research model.</p>
+      <small>Python • NLP • Deep Learning</small>
+    </div>
+
+  </div>
+</section>
+
+<section>
+  <h2>Skills</h2>
+  <div class="skills">
+    <span>React</span>
+    <span>Node.js</span>
+    <span>Express</span>
+    <span>MongoDB</span>
+    <span>Python</span>
+    <span>Machine Learning</span>
+    <span>Deep Learning</span>
+    <span>Git</span>
+    <span>SQL</span>
+  </div>
+</section>
+
+<section>
+  <h2>Experience</h2>
+  <div class="card">
+    <h3>Founder – Qube Media</h3>
+    <p>Led creative agency delivering digital media solutions.</p>
+  </div>
+
+  <div class="card">
+    <h3>Sales Executive Intern – Reachify Innovations</h3>
+    <p>Managed outreach & customer communication workflows.</p>
+  </div>
+</section>
+
+<footer>
+  © 2026 Yash Vardhan Sharma | Built for Placement 🚀
+</footer>
+
+<script>
+function toggleMode(){
+  document.body.classList.toggle("light");
+}
+</script>
+
+</body>
+</html>
